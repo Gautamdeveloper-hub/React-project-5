@@ -1,8 +1,10 @@
-.KgItem {
-  width: 50%;
-}
+
 .AgSpan {
   color: rgb(255, 3, 205);
   font-weight: 600;
   font-size: 16px;
+}
+.button{
+  float: right;
+
 }

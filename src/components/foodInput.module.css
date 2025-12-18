@@ -1,0 +1,11 @@
+.input{
+  width:80%;
+  margin: 25px;
+  padding: 5px;
+ border-radius: 10px;
+}
+.button{
+  border-radius: 10px;
+  background-color: blueviolet;
+
+}
