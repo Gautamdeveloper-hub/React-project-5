@@ -16,7 +16,9 @@ const FoodItems = ({items}) => {
            bought={activeItem.includes(item)}
            handleBuyButton={(e)=> {onBuyButton(item, e)
             confirm(` Do you want to buy ${item}`);
-          }}></Items>
+          }}>
+            
+          </Items>
         ))}
         
       </ul>

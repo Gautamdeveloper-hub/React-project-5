@@ -35,7 +35,6 @@ const App = () => {
 
       <Container>
         <p>
-          {" "}
           Above is the list of Healthy foods that are goods for your health and
           well being.
         </p>
